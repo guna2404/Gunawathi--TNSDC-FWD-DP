@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S. Gunawathi - Portfolio</title>
+    <!-- Use Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Google Fonts for a clean look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Create a beautiful gradient background */
+            background: linear-gradient(135deg, #f0f4f8, #c8d1e0);
+        }
+        /* Custom scrollbar for a polished look */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header Section (Hero) -->
+    <header class="relative overflow-hidden py-16 md:py-24 text-center text-white bg-gradient-to-br from-indigo-500 to-purple-600 shadow-xl">
+        <div class="container mx-auto px-6">
+            <h1 class="text-3xl md:text-5xl font-extrabold mb-4 animate-fade-in">S. Gunawathi</h1>
+            <p class="text-lg md:text-2xl font-medium mb-6 animate-fade-in-delay-1">Computer Science Department</p>
+            <p class="max-w-xl mx-auto text-sm md:text-base animate-fade-in-delay-2">
+                A passionate and dedicated professional with a strong foundation in computer science, committed to building innovative solutions and contributing to technological advancement.
+            </p>
+        </div>
+        <!-- Abstract shapes for visual effect -->
+        <div class="absolute inset-0 z-0">
+            <svg class="w-full h-full opacity-10" viewBox="0 0 100 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 50 Q 25 -10, 50 50 T 100 50 L 100 100 L 0 100 Z" fill="white" />
+            </svg>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12 md:py-20">
+        
+        <!-- About Section -->
+        <section id="about" class="bg-white rounded-2xl shadow-xl p-8 md:p-12 mb-12 transform transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-center text-gray-900 mb-6">About Me</h2>
+            <div class="text-center md:text-left md:flex md:items-center">
+                <div class="md:w-1/3 flex justify-center mb-6 md:mb-0">
+                    <!-- Placeholder image, you can replace this with a professional photo -->
+                    <img src="https://placehold.co/200x200/4a90e2/ffffff?text=SG" alt="S. Gunawathi" class="rounded-full w-32 h-32 md:w-48 md:h-48 border-4 border-purple-500 shadow-md">
+                </div>
+                <div class="md:w-2/3 md:pl-8">
+                    <p class="text-lg leading-relaxed text-gray-600">
+                        I am S. Gunawathi from the Computer Science Department, with expertise in various programming languages and software development methodologies. My passion lies in creating efficient and scalable solutions for real-world problems. I am a lifelong learner, always seeking to expand my knowledge and skills in the ever-evolving tech landscape. This portfolio showcases some of my skills and projects that reflect my passion for technology.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="bg-white rounded-2xl shadow-xl p-8 md:p-12 mb-12 transform transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-center text-gray-900 mb-6">Skills</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Skill Card -->
+                <div class="bg-gray-100 rounded-xl p-4 text-center shadow-inner hover:bg-purple-100 transition duration-300">
+                    <span class="text-4xl">💻</span>
+                    <p class="font-semibold mt-2">Programming Languages</p>
+                    <p class="text-sm text-gray-600">C++, Python, Java</p>
+                </div>
+                <!-- Skill Card -->
+                <div class="bg-gray-100 rounded-xl p-4 text-center shadow-inner hover:bg-purple-100 transition duration-300">
+                    <span class="text-4xl">🌐</span>
+                    <p class="font-semibold mt-2">Web Technologies</p>
+                    <p class="text-sm text-gray-600">HTML, CSS, JavaScript</p>
+                </div>
+                <!-- Skill Card -->
+                <div class="bg-gray-100 rounded-xl p-4 text-center shadow-inner hover:bg-purple-100 transition duration-300">
+                    <span class="text-4xl">🗄️</span>
+                    <p class="font-semibold mt-2">Databases</p>
+                    <p class="text-sm text-gray-600">MySQL, MongoDB</p>
+                </div>
+                <!-- Skill Card -->
+                <div class="bg-gray-100 rounded-xl p-4 text-center shadow-inner hover:bg-purple-100 transition duration-300">
+                    <span class="text-4xl">🛠️</span>
+                    <p class="font-semibold mt-2">Frameworks & Libraries</p>
+                    <p class="text-sm text-gray-600">React, Node.js</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="bg-white rounded-2xl shadow-xl p-8 md:p-12 mb-12 transform transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-center text-gray-900 mb-6">Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="bg-gray-100 rounded-xl shadow-md overflow-hidden">
+                    <img src="https://placehold.co/600x400/81C784/ffffff?text=Project+1" alt="Project 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">E-commerce Website</h3>
+                        <p class="text-gray-600 text-sm">Developed a full-stack e-commerce platform using React and Node.js with secure payment gateways and user authentication.</p>
+                        <a href="#" class="inline-block mt-4 text-purple-600 hover:text-purple-800 font-semibold transition-colors duration-300">View Project &rarr;</a>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="bg-gray-100 rounded-xl shadow-md overflow-hidden">
+                    <img src="https://placehold.co/600x400/FFB74D/ffffff?text=Project+2" alt="Project 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Data Visualization Dashboard</h3>
+                        <p class="text-gray-600 text-sm">Created an interactive dashboard to visualize complex datasets, utilizing D3.js for dynamic charts and graphs.</p>
+                        <a href="#" class="inline-block mt-4 text-purple-600 hover:text-purple-800 font-semibold transition-colors duration-300">View Project &rarr;</a>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="bg-gray-100 rounded-xl shadow-md overflow-hidden">
+                    <img src="https://placehold.co/600x400/64B5F6/ffffff?text=Project+3" alt="Project 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Mobile App for Health Tracking</h3>
+                        <p class="text-gray-600 text-sm">Designed and developed a cross-platform mobile application for tracking fitness activities and health metrics.</p>
+                        <a href="#" class="inline-block mt-4 text-purple-600 hover:text-purple-800 font-semibold transition-colors duration-300">View Project &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-white rounded-2xl shadow-xl p-8 md:p-12 text-center transform transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Get in Touch</h2>
+            <p class="text-lg text-gray-600 mb-6">Feel free to reach out for collaborations or inquiries.</p>
+            <a href="mailto:sgunawathijncw2006@gmail.com" class="inline-block bg-indigo-500 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-indigo-600 transition duration-300">
+                Email Me: sgunawathijncw2006@gmail.com
+            </a>
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-6 text-gray-600 bg-white shadow-inner">
+        <p>&copy; 2024 S. Gunawathi. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
